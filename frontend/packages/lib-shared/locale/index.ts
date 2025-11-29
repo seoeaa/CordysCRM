@@ -8,6 +8,7 @@ import type { I18nOptions } from 'vue-i18n';
 export const LOCALE_OPTIONS = [
   { label: '中文', value: 'zh-CN' },
   { label: 'English', value: 'en-US' },
+  { label: 'Русский', value: 'ru-RU' },
 ];
 
 // eslint-disable-next-line import/no-mutable-exports
